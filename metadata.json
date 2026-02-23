@@ -1,0 +1,5 @@
+{
+  "name": "Global Finance Command Center",
+  "description": "Production-grade internal financial dashboard with role-based access control for multi-outlet operations.",
+  "requestFramePermissions": []
+}
